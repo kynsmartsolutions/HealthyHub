@@ -1,0 +1,82 @@
+/* ==========================================================================
+   HealthyHub — Design tokens
+   ========================================================================== */
+
+:root {
+  /* Brand greens */
+  --green-950: #082a1b;
+  --green-900: #0d3b26;
+  --green-800: #115133;
+  --green-700: #14663f;
+  --green-600: #1a7f4f;
+  --green-500: #22a06b;
+  --green-400: #45bd87;
+  --green-200: #bfe8d3;
+  --green-100: #e2f4ea;
+  --green-50: #f0faf4;
+
+  /* Warm neutrals */
+  --cream: #fdf9f1;
+  --cream-2: #f9f2e6;
+  --cream-3: #f3ebdb;
+  --sand: #e8dfcc;
+
+  /* Accent orange */
+  --orange-600: #dd6611;
+  --orange-500: #f2751b;
+  --orange-400: #f99449;
+  --orange-100: #fdeada;
+  --orange-50: #fff5ec;
+
+  /* Ink / text */
+  --ink: #16211b;
+  --ink-2: #41504a;
+  --ink-3: #6b7a73;
+  --ink-4: #94a19b;
+
+  --white: #ffffff;
+  --line: #e7e2d6;
+  --line-2: #dcd5c5;
+  --line-green: #d7ebdf;
+
+  /* Status */
+  --danger: #c8452c;
+  --danger-50: #fdefeb;
+  --success: #1a7f4f;
+  --success-50: #e9f7ef;
+
+  /* Typography */
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+
+  /* Radii */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 30px;
+  --r-pill: 999px;
+
+  /* Elevation */
+  --sh-xs: 0 1px 2px rgba(22, 33, 27, 0.06);
+  --sh-sm: 0 2px 8px rgba(22, 33, 27, 0.06);
+  --sh-md: 0 10px 30px -12px rgba(22, 33, 27, 0.18);
+  --sh-lg: 0 26px 60px -28px rgba(13, 59, 38, 0.38);
+  --sh-accent: 0 16px 34px -16px rgba(242, 117, 27, 0.55);
+
+  /* Layout */
+  --container: 1200px;
+  --container-narrow: 780px;
+  --nav-h: 76px;
+  --section-y: clamp(64px, 8vw, 108px);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 0.32s;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-h: 66px;
+  }
+}

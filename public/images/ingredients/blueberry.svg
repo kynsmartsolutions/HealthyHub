@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Blueberries">
+  <defs>
+    <radialGradient id="berryA" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8199e6"/>
+      <stop offset="55%" stop-color="#405bb9"/>
+      <stop offset="100%" stop-color="#243571"/>
+    </radialGradient>
+    <radialGradient id="berryB" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#98a8e9"/>
+      <stop offset="52%" stop-color="#506cc7"/>
+      <stop offset="100%" stop-color="#2b3f83"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="105" rx="40" ry="9" fill="#1d2a55" opacity=".14"/>
+  <circle cx="46" cy="64" r="29" fill="url(#berryA)"/>
+  <circle cx="86" cy="58" r="25" fill="url(#berryB)"/>
+  <circle cx="70" cy="92" r="22" fill="url(#berryA)"/>
+  <path d="M40 44c5-4 11-5 15-4-2 4-5 7-9 9-3 1-5 0-6-5Z" fill="#31417d" opacity=".9"/>
+  <path d="M82 38c4-3 9-4 13-3-2 4-4 6-8 7-3 1-4 0-5-4Z" fill="#31417d" opacity=".9"/>
+  <path d="M65 74c4-3 9-4 12-2-2 4-5 6-8 7-2 0-4-1-4-5Z" fill="#31417d" opacity=".9"/>
+  <ellipse cx="37" cy="54" rx="7" ry="5" fill="#c5d2ff" opacity=".45" transform="rotate(-28 37 54)"/>
+  <ellipse cx="78" cy="49" rx="6" ry="4" fill="#d5defe" opacity=".5" transform="rotate(-25 78 49)"/>
+  <ellipse cx="61" cy="84" rx="5" ry="3.5" fill="#c5d2ff" opacity=".42" transform="rotate(-22 61 84)"/>
+</svg>

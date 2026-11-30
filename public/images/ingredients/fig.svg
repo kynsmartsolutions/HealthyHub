@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Fig">
+  <defs>
+    <radialGradient id="figSkin" cx="38%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#9d5f8f"/>
+      <stop offset="55%" stop-color="#6e386a"/>
+      <stop offset="100%" stop-color="#41213f"/>
+    </radialGradient>
+    <radialGradient id="figFlesh" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f6b4b4"/>
+      <stop offset="58%" stop-color="#d97486"/>
+      <stop offset="100%" stop-color="#a33f5d"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="109" rx="34" ry="8" fill="#3f2239" opacity=".14"/>
+  <path d="M64 27c9 12 26 25 26 44 0 21-12 35-26 35S38 92 38 71c0-19 17-32 26-44Z" fill="url(#figSkin)"/>
+  <path d="M64 39c7 10 18 21 18 34 0 16-8 27-18 27s-18-11-18-27c0-13 11-24 18-34Z" fill="url(#figFlesh)" opacity=".96"/>
+  <circle cx="56" cy="72" r="2.2" fill="#f7d2c9"/>
+  <circle cx="65" cy="66" r="2.2" fill="#f7d2c9"/>
+  <circle cx="73" cy="74" r="2.2" fill="#f7d2c9"/>
+  <circle cx="62" cy="82" r="2.2" fill="#f7d2c9"/>
+  <circle cx="53" cy="85" r="1.8" fill="#f7d2c9"/>
+  <circle cx="71" cy="88" r="1.8" fill="#f7d2c9"/>
+  <path d="M64 31c-1-6 1-11 6-14" fill="none" stroke="#4a6b35" stroke-width="5" stroke-linecap="round"/>
+  <path d="M69 22c8-7 17-8 24-5-4 8-12 13-21 12" fill="#5f8a44"/>
+  <path d="M70 25c6-3 12-4 17-3" fill="none" stroke="#87ac68" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <ellipse cx="52" cy="58" rx="6" ry="9" fill="#d2a1c7" opacity=".28" transform="rotate(-18 52 58)"/>
+</svg>

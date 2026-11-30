@@ -1,0 +1,33 @@
+{
+  "name": "healthyhub",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --pretty",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "vite preview",
+    "admin:create": "node scripts/create-admin.mjs",
+    "demo:seed": "node scripts/seed-demo-shops.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.118.0",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@rollup/rollup-linux-x64-gnu": "^4.69.1",
+    "@types/google.maps": "^3.66.10",
+    "@types/leaflet": "^1.9.23",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "puppeteer-core": "^25.15.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.9"
+  }
+}
